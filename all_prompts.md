@@ -13,6 +13,7 @@ Status key:
 3. Set: snowy clearing
 4. Dressing the owl: local fills (tried, hidden)
 5. Dressing the owl: reference sheet (used)
+6. Bonus card: the owl projecting pixels (used)
 
 ---
 
@@ -280,6 +281,28 @@ I made a new 4800x3200 canvas with the owl on the left and the flat sweater on t
   "light": "soft studio light, gentle shadows, the same stylised 3D feature-animation render",
   "background": "plain light grey",
   "avoid": ["plain undecorated sleeves", "a low neckline showing the brown chest", "jeans or shoes in frame", "two owls", "changed or garbled text", "sleeve graphics swapped between sides"]
+}
+```
+
+## 6. Bonus card: the owl projecting pixels (used, gallery image)
+
+- **Status:** Used. This is the extra image in the project gallery, made in the last minutes before the deadline.
+- **Technique:** the same reference-sheet trick as section 5, with the finished card as the reference instead of the owl and the sweater.
+- **Canvas:** 5000x3500, background `#F2EDE3`. The finished card sits on the left half; only the empty right half is selected.
+- **Result:** worked on the first generation. I cropped the right half and exported it as a JPG.
+
+```json
+{
+  "task": "in the selected empty right half, make a second holiday card in the exact same design as the card on the left",
+  "keep_exactly": "the same owl character: same face, glasses, swept black hair, brown feathers, the same cream pixel-knit sweater with every motif in place (selection box around the pixel owl, 'SCHOLAR & A GENTLEMAN', grab-hand cursor with red bauble, tool-icon column on the viewer's left sleeve, five layer slabs with the 4th blue on the viewer's right sleeve, colour-picker band, light-blue shirt collar)",
+  "layout": "same Swiss layout: off-white paper, a bold black sans-serif headline at the top, a rectangular image window below it, the owl's hair breaking out of the top of the window, a small footer line in black caps",
+  "headline": "HAPPY HOLIDAYS",
+  "footer_left": "CHRISTMAS 2026",
+  "footer_right": "LAYER 02 / HOLIDAY",
+  "action": "the owl stands three-quarter to camera at a small retro computer, one wing-hand on the keyboard, the other raised; from the screen a beam of light projects glowing square pixels out into the snowy clearing, and where the pixels land they build snow-covered firs and falling square snowflakes",
+  "scene": "the same snowy pine clearing at blue hour, warm string lights on one fir, edges dissolving into square pixels and a grey-and-white transparency checkerboard",
+  "light": "cool blue dusk ambient, the warm glow of the screen lighting the owl's face and sweater from below, the same stylised 3D feature-animation render as the left card",
+  "avoid": ["changing the owl's face, glasses or hair", "changing or dropping sweater motifs", "swapped sleeve graphics", "a second owl", "garbled text", "a real human hand", "anything on the left half"]
 }
 ```
 
